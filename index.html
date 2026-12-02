@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Md. Sakhawat Hossain</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f7fa, #fce4ec, #fff3e0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px;
+        }
+        table {
+            width: 100%;
+            max-width: 450px;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            border: 2px solid #004d40;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        th, td {
+            border: 1.5px solid #263238;
+            padding: 14px 16px;
+            text-align: left;
+            font-size: 16px;
+        }
+        /* Header Section */
+        .header-title {
+            background: linear-gradient(90deg, #004d40, #00897b);
+            color: #ffffff;
+            text-align: center;
+            font-size: 21px;
+            font-weight: bold;
+            padding: 18px;
+            letter-spacing: 0.5px;
+        }
+        /* Profile Section */
+        .profile-pic-cell {
+            background-color: #e0f2f1;
+            text-align: center;
+            width: 35%;
+        }
+        .profile-pic-cell img {
+            width: 90px;
+            height: 105px;
+            object-fit: cover;
+            border: 2px solid #00695c;
+            border-radius: 6px;
+            background-color: #ffffff;
+        }
+        .profile-heading-cell {
+            background: linear-gradient(135deg, #b2ebf2, #e0f7fa);
+            text-align: center;
+        }
+        .profile-heading-cell h2 {
+            margin: 0;
+            color: #004d40;
+            font-size: 20px;
+        }
+        .profile-heading-cell p {
+            margin: 6px 0 0;
+            color: #00695c;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        /* Colorful Rows */
+        .row-name { background-color: #c8e6c9; }
+        .row-inst { background-color: #fff9c4; }
+        .row-form { background-color: #f8bbd0; }
+        .row-house { background-color: #e1bee7; }
+        .row-roll { background-color: #ffe0b2; }
+
+        .label {
+            font-weight: bold;
+            color: #1b5e20;
+            width: 35%;
+        }
+        .row-inst .label { color: #f57f17; }
+        .row-form .label { color: #880e4f; }
+        .row-house .label { color: #4a148c; }
+        .row-roll .label { color: #e65100; }
+
+        .value {
+            color: #212121;
+            font-weight: 500;
+        }
+        /* Aim Section */
+        .aim-cell {
+            background: linear-gradient(180deg, #ffffff, #e8f5e9);
+            padding: 18px;
+        }
+        .aim-cell h3 {
+            margin: 0 0 10px 0;
+            color: #00695c;
+            font-size: 18px;
+            border-bottom: 2px solid #80cbc4;
+            display: inline-block;
+            padding-bottom: 3px;
+        }
+        .aim-cell p {
+            margin: 0;
+            color: #333333;
+            line-height: 1.6;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <!-- Top Header -->
+        <tr>
+            <th colspan="2" class="header-title">
+                Rajshahi Cantonment Public<br>School &amp; College
+            </th>
+        </tr>
+
+        <!-- Photo & Title Row -->
+        <tr>
+            <td class="profile-pic-cell">
+                <img src="rasel.jpg" alt="Md. Sakhawat Hossain">
+            </td>
+            <td class="profile-heading-cell">
+                <h2>STUDENT PROFILE</h2>
+                <p>Student Information Table</p>
+            </td>
+        </tr>
+
+        <!-- Information Rows -->
+        <tr class="row-name">
+            <td class="label">Name:</td>
+            <td class="value">Md. Sakhawat Hossain</td>
+        </tr>
+        <tr class="row-inst">
+            <td class="label">Institution:</td>
+            <td class="value">Rajshahi Cantonment<br>Public School &amp; College</td>
+        </tr>
+        <tr class="row-form">
+            <td class="label">Form:</td>
+            <td class="value">Kadam</td>
+        </tr>
+        <tr class="row-house">
+            <td class="label">House:</td>
+            <td class="value">Teesta</td>
+        </tr>
+        <tr class="row-roll">
+            <td class="label">Roll No:</td>
+            <td class="value">130</td>
+        </tr>
+
+        <!-- My Aim Section -->
+        <tr>
+            <td colspan="2" class="aim-cell">
+                <h3>My Aim</h3>
+                <p>
+                    Above all else, my greatest dream in life is to become an honest, respected, and good human being. I want to achieve something meaningful in life through hard work, sincerity, and continuous learning, so that I can make my family proud and contribute positively to society.
+                </p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
